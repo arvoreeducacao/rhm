@@ -282,7 +282,7 @@ skills: [refinement, code-review, qa-testing, debugging]
 | `@arvoretech/tempmail-mcp` | Create temporary emails for E2E test flows |
 | `@playwright/mcp` | Control a browser to test your app |
 
-MCPs are maintained at [arvore-mcp-servers](https://github.com/arvoreeducacao/arvore-mcp-servers).
+MCPs are maintained at [arvore-mcp-servers](https://github.com/arvoreeducacao-oss/arvore-mcp-servers).
 
 ---
 

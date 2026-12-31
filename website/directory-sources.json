@@ -1,5 +1,5 @@
 {
-  "registry": "arvoreeducacao/rhm",
+  "registry": "arvoreeducacao-oss/rhm",
   "curated": [
     {
       "repo": "vercel-labs/agent-skills",

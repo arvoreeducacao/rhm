@@ -60,7 +60,7 @@ export function createWorkspaceTasks(
           if (!isValidSkillName(skill)) continue
           try {
             await downloadDirFromGitHub(
-              'arvoreeducacao/rhm',
+              'arvoreeducacao-oss/rhm',
               `skills/${skill}`,
               join(skillsDir, skill),
             )

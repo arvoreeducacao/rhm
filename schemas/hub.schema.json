@@ -1,6 +1,6 @@
 {
   "$schema": "http://json-schema.org/draft-07/schema#",
-  "$id": "https://raw.githubusercontent.com/arvoreeducacao/rhm/main/schemas/hub.schema.json",
+  "$id": "https://raw.githubusercontent.com/arvoreeducacao-oss/rhm/main/schemas/hub.schema.json",
   "title": "Repo Hub Manifest",
   "description": "Configuration file for AI-aware multi-repository workspaces",
   "type": "object",

@@ -20,7 +20,7 @@ export interface InitWorkspaceOptions {
 export const DEFAULT_HUB_CLI_VERSION_RANGE = "^0.29.1";
 
 const SCHEMA_COMMENT =
-  "# yaml-language-server: $schema=https://raw.githubusercontent.com/arvoreeducacao/rhm/main/schemas/hub.schema.json\n";
+  "# yaml-language-server: $schema=https://raw.githubusercontent.com/arvoreeducacao-oss/rhm/main/schemas/hub.schema.json\n";
 
 const REPO_HELPER_MAP: Record<string, string> = {
   nestjs: "repo.nestjs",
@@ -187,7 +187,7 @@ function buildInitReadme(options: InitWorkspaceOptions): string {
   return [
     `# ${options.name}`,
     "",
-    `Powered by [Repo Hub](https://github.com/arvoreeducacao/rhm).`,
+    `Powered by [Repo Hub](https://github.com/arvoreeducacao-oss/rhm).`,
     "",
     "## Getting Started",
     "",

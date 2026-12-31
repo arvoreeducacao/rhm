@@ -5,7 +5,7 @@ import chalk from "chalk";
 import { resolveConfigPath, loadHubConfig, type HubConfig, type MCPConfig } from "../core/hub-config.js";
 
 const SCHEMA_COMMENT =
-  "# yaml-language-server: $schema=https://raw.githubusercontent.com/arvoreeducacao/rhm/main/schemas/hub.schema.json\n";
+  "# yaml-language-server: $schema=https://raw.githubusercontent.com/arvoreeducacao-oss/rhm/main/schemas/hub.schema.json\n";
 
 export const mcpCommand = new Command("mcp")
   .description("Manage MCP servers")

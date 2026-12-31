@@ -6,7 +6,7 @@ import { execSync } from "node:child_process";
 import chalk from "chalk";
 import { checkAndAutoRegenerate } from "../core/auto-regenerate.js";
 
-const DEFAULT_REGISTRY_REPO = process.env.HUB_REGISTRY || "arvoreeducacao/rhm";
+const DEFAULT_REGISTRY_REPO = process.env.HUB_REGISTRY || "arvoreeducacao-oss/rhm";
 const DEFAULT_BRANCH = "main";
 
 function tmpDir(): string {

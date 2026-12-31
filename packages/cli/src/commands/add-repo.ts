@@ -7,7 +7,7 @@ import chalk from "chalk";
 import { resolveConfigPath, type HubConfig } from "../core/hub-config.js";
 
 const SCHEMA_COMMENT =
-  "# yaml-language-server: $schema=https://raw.githubusercontent.com/arvoreeducacao/rhm/main/schemas/hub.schema.json\n";
+  "# yaml-language-server: $schema=https://raw.githubusercontent.com/arvoreeducacao-oss/rhm/main/schemas/hub.schema.json\n";
 
 export const addRepoCommand = new Command("add-repo")
   .description("Add a repository to the hub")

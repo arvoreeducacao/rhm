@@ -5,7 +5,7 @@ import chalk from "chalk";
 import type { HubConfig } from "./hub-config.js";
 import { downloadDirFromGitHub } from "@arvoretech/hub-core";
 
-const DEFAULT_REGISTRY_REPO = process.env.HUB_REGISTRY || "arvoreeducacao/rhm";
+const DEFAULT_REGISTRY_REPO = process.env.HUB_REGISTRY || "arvoreeducacao-oss/rhm";
 
 export function collectConfigSkills(config: HubConfig): string[] {
   const names = new Set<string>();
