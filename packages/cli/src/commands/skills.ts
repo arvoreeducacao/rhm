@@ -9,7 +9,7 @@ import { checkAndAutoRegenerate } from "../core/auto-regenerate.js";
 import { loadHubConfig } from "../core/hub-config.js";
 import { collectConfigSkills, installConfigSkills } from "../core/install-skills.js";
 
-const DEFAULT_REGISTRY_REPO = process.env.HUB_REGISTRY || "arvoreeducacao/rhm";
+const DEFAULT_REGISTRY_REPO = process.env.HUB_REGISTRY || "arvoreeducacao-oss/rhm";
 
 function tmpDir(): string {
   return join(process.env.TMPDIR || "/tmp", `hub-skills-${Date.now()}`);

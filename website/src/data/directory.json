@@ -4,12 +4,12 @@
     "description": "AWS infrastructure patterns. Use when working with AWS services, secrets, ECS/EKS, RDS, S3, CloudWatch, or debugging infrastructure issues.",
     "type": "skill",
     "source": "registry",
-    "repo": "arvoreeducacao/rhm",
+    "repo": "arvoreeducacao-oss/rhm",
     "installCmd": "hub skills add aws",
     "verified": true,
     "fromRegistry": true,
     "stars": 17,
-    "sourceUrl": "https://github.com/arvoreeducacao/rhm/blob/main/skills/aws/SKILL.md",
+    "sourceUrl": "https://github.com/arvoreeducacao-oss/rhm/blob/main/skills/aws/SKILL.md",
     "contentPreview": "# AWS Infrastructure Guide\n\n## When to Use This Skill\n\nUse when working with AWS Secrets Manager, debugging ECS/EKS deployments, managing RDS databases, troubleshooting infrastructure, or deploying applications.\n\n## Secrets Management\n\n```bash\naws secretsmanager list-secrets\naws secretsmanager get-secret-value --secret-id <secret-name>\naws secretsmanager update-secret --secret-id <secret-name> --secret-string '{\"key\":\"value\"}'\naws secretsmanager create-secret --name <name> --secret-string '{\"key\":\"value\"}'\n```\n\n## ECS Operations\n\n```bash\naws ecs list-clusters\naws ecs list-services --cluster <cluster>\naws ecs describe-services --cluster <cluster> --services <service>\naws ecs list-tasks --cluster <cluster> --service-name <service>\naws ecs update-service --cluster <cluster> --service <service\n..."
   },
   {
@@ -17,12 +17,12 @@
     "description": "NestJS backend development patterns. Use when developing backend APIs with NestJS, TypeORM/Prisma, and TypeScript.",
     "type": "skill",
     "source": "registry",
-    "repo": "arvoreeducacao/rhm",
+    "repo": "arvoreeducacao-oss/rhm",
     "installCmd": "hub skills add backend-nestjs",
     "verified": true,
     "fromRegistry": true,
     "stars": 17,
-    "sourceUrl": "https://github.com/arvoreeducacao/rhm/blob/main/skills/backend-nestjs/SKILL.md",
+    "sourceUrl": "https://github.com/arvoreeducacao-oss/rhm/blob/main/skills/backend-nestjs/SKILL.md",
     "contentPreview": "# NestJS Backend Development\n\n## When to Use This Skill\n\nUse when developing backend code in a NestJS project with TypeScript.\n\n## Recommended Project Structure\n\n```\nsrc/\n├── core/\n│   ├── config/              # Configuration (env validation)\n│   ├── database/            # Database connections, migrations\n│   ├── guards/              # Auth guards\n│   ├── interceptors/        # Request/response interceptors\n│   ├── filters/             # Exception filters\n│   └── decorators/          # Custom decorators\n├── modules/\n│   └── <domain>/\n│       ├── application/     # Use cases / services\n│       ├── domain/          # Entities, value objects, interfaces\n│       ├── infrastructure/  # Repositories, external services\n│       ├── presentation/    # Controllers, DTOs, validators\n│       └── <doma\n..."
   },
   {
@@ -30,12 +30,12 @@
     "description": "Code review knowledge. Use when reviewing an implementation against requirements, validating code quality, checking edge cases and security, or before opening a PR.",
     "type": "skill",
     "source": "registry",
-    "repo": "arvoreeducacao/rhm",
+    "repo": "arvoreeducacao-oss/rhm",
     "installCmd": "hub skills add code-review",
     "verified": true,
     "fromRegistry": true,
     "stars": 17,
-    "sourceUrl": "https://github.com/arvoreeducacao/rhm/blob/main/skills/code-review/SKILL.md",
+    "sourceUrl": "https://github.com/arvoreeducacao-oss/rhm/blob/main/skills/code-review/SKILL.md",
     "contentPreview": "# Code Review\n\nUse this skill when reviewing code — whether a formal review pass, a self-check before delivery, or a \"take a look at this\" request. For an independent review, prefer running it in a fresh subagent context so the review is not biased by the implementation reasoning.\n\n## Review Process\n\nFor each repository with changes:\n\n1. Read the relevant skill to understand project conventions\n2. Verify the implementation matches the stated requirements\n3. Run build and lint commands\n4. Check for edge cases, error handling, and security\n5. Verify tests cover the important paths\n\n## What to check\n\n- Correctness against the requirement (not just \"does it run\")\n- Error handling, timeouts, and invalid input\n- Security: injection, auth, secret handling, unsafe deserialization\n- Consistency wit\n..."
   },
   {
@@ -43,12 +43,12 @@
     "description": "MySQL database patterns. Use when querying database schema, exploring data, understanding table relationships, or debugging data issues.",
     "type": "skill",
     "source": "registry",
-    "repo": "arvoreeducacao/rhm",
+    "repo": "arvoreeducacao-oss/rhm",
     "installCmd": "hub skills add database-mysql",
     "verified": true,
     "fromRegistry": true,
     "stars": 17,
-    "sourceUrl": "https://github.com/arvoreeducacao/rhm/blob/main/skills/database-mysql/SKILL.md",
+    "sourceUrl": "https://github.com/arvoreeducacao-oss/rhm/blob/main/skills/database-mysql/SKILL.md",
     "contentPreview": "# MySQL Database Guide\n\n## When to Use This Skill\n\nUse when exploring database schema, understanding data relationships, debugging data issues, writing queries, or creating migrations.\n\n## MCP Tools\n\nUse the MySQL MCP for read-only access:\n\n```\nlist_tables  — List all tables in the database\nread_query   — Execute SELECT queries (read-only)\n```\n\n## Common Patterns\n\n### Explore Schema\n\n```sql\nSHOW TABLES;\nSHOW COLUMNS FROM <table>;\nDESCRIBE <table>;\nSHOW INDEX FROM <table>;\n```\n\n### Understand Relationships\n\n```sql\nSELECT\n  TABLE_NAME, COLUMN_NAME, REFERENCED_TABLE_NAME, REFERENCED_COLUMN_NAME\nFROM INFORMATION_SCHEMA.KEY_COLUMN_USAGE\nWHERE REFERENCED_TABLE_NAME IS NOT NULL\n  AND TABLE_SCHEMA = DATABASE();\n```\n\n### Count and Sample\n\n```sql\nSELECT COUNT(*) FROM <table> WHERE <condition>;\nSELEC\n..."
   },
   {
@@ -56,12 +56,12 @@
     "description": "Systematic debugging knowledge. Use when diagnosing errors, investigating unexpected behavior, doing root cause analysis, or troubleshooting production issues.",
     "type": "skill",
     "source": "registry",
-    "repo": "arvoreeducacao/rhm",
+    "repo": "arvoreeducacao-oss/rhm",
     "installCmd": "hub skills add debugging",
     "verified": true,
     "fromRegistry": true,
     "stars": 17,
-    "sourceUrl": "https://github.com/arvoreeducacao/rhm/blob/main/skills/debugging/SKILL.md",
+    "sourceUrl": "https://github.com/arvoreeducacao-oss/rhm/blob/main/skills/debugging/SKILL.md",
     "contentPreview": "# Debugging\n\nUse this skill for systematic diagnosis of complex problems, root cause analysis, and resolution.\n\n## Context collection\n\nBefore starting, collect:\n\n| Information | Why it matters |\n|-------------|---------------|\n| Symptoms and error messages | Starting point for investigation |\n| Environment (dev/staging/prod) | Determines available tools and access |\n| Steps to reproduce | Allows hypothesis validation |\n| Timeline of when it started | Correlates with deploys/changes |\n| Recent changes | Primary candidates for root cause |\n\n## Diagnostic approach\n\n1. **Symptom analysis** — Understand exactly what's happening\n2. **Hypothesis formation** — List possible causes ordered by probability\n3. **Systematic elimination** — Test each hypothesis methodically\n4. **Evidence collection** — \n..."
   },
   {
@@ -69,12 +69,12 @@
     "description": "NextJS frontend development patterns. Use when developing frontend code with NextJS, React, Tailwind, and TypeScript.",
     "type": "skill",
     "source": "registry",
-    "repo": "arvoreeducacao/rhm",
+    "repo": "arvoreeducacao-oss/rhm",
     "installCmd": "hub skills add frontend-nextjs",
     "verified": true,
     "fromRegistry": true,
     "stars": 17,
-    "sourceUrl": "https://github.com/arvoreeducacao/rhm/blob/main/skills/frontend-nextjs/SKILL.md",
+    "sourceUrl": "https://github.com/arvoreeducacao-oss/rhm/blob/main/skills/frontend-nextjs/SKILL.md",
     "contentPreview": "# NextJS Frontend Development\n\n## When to Use This Skill\n\nUse when developing frontend code in a NextJS project with React, Tailwind, and TypeScript.\n\n## Recommended Project Structure\n\n```\nsrc/\n├── app/                    # Routes, layouts, server components\n├── components/\n│   ├── ui/                 # Design system primitives (shadcn/ui)\n│   ├── common/             # Reusable generic components\n│   ├── layout/             # Header, Footer, Sidebar\n│   └── icons/\n├── features/\n│   └── <domain>/\n│       ├── components/\n│       ├── hooks/\n│       ├── stores/\n│       ├── services/\n│       ├── constants/\n│       └── types/\n├── shared/\n│   ├── hooks/\n│   ├── utils/\n│   ├── stores/\n│   ├── services/\n│   ├── constants/\n│   └── types/\n└── styles/\n```\n\n## Organization Rules\n\n- `components/ui` — De\n..."
   },
   {
@@ -82,12 +82,12 @@
     "description": "Kubernetes/EKS patterns. Use when managing deployments, pods, troubleshooting containers, viewing logs, or scaling applications.",
     "type": "skill",
     "source": "registry",
-    "repo": "arvoreeducacao/rhm",
+    "repo": "arvoreeducacao-oss/rhm",
     "installCmd": "hub skills add kubernetes",
     "verified": true,
     "fromRegistry": true,
     "stars": 17,
-    "sourceUrl": "https://github.com/arvoreeducacao/rhm/blob/main/skills/kubernetes/SKILL.md",
+    "sourceUrl": "https://github.com/arvoreeducacao-oss/rhm/blob/main/skills/kubernetes/SKILL.md",
     "contentPreview": "# Kubernetes Operations Guide\n\n## When to Use This Skill\n\nUse when managing Kubernetes deployments, troubleshooting pod issues, viewing application logs, scaling services, or debugging container problems.\n\n## Common Operations\n\n### View Resources\n\n```bash\nkubectl get pods -n <namespace>\nkubectl get pods -n <namespace> -o wide\nkubectl get pods -n <namespace> -l app=<app-name>\nkubectl get deployments -n <namespace>\nkubectl get svc -n <namespace>\nkubectl get ingress -n <namespace>\nkubectl get all -n <namespace>\n```\n\n### Logs\n\n```bash\nkubectl logs -n <namespace> <pod-name>\nkubectl logs -n <namespace> <pod-name> -f\nkubectl logs -n <namespace> <pod-name> --tail=100\nkubectl logs -n <namespace> <pod-name> --previous\nkubectl logs -n <namespace> -l app=<app-name> --all-containers=true\nkubectl logs -\n..."
   },
   {
@@ -95,12 +95,12 @@
     "description": "QA test planning patterns. Use when creating test plans, writing test cases, building regression suites, validating designs against Figma, or documenting bugs.",
     "type": "skill",
     "source": "registry",
-    "repo": "arvoreeducacao/rhm",
+    "repo": "arvoreeducacao-oss/rhm",
     "installCmd": "hub skills add qa-test-planner",
     "verified": true,
     "fromRegistry": true,
     "stars": 17,
-    "sourceUrl": "https://github.com/arvoreeducacao/rhm/blob/main/skills/qa-test-planner/SKILL.md",
+    "sourceUrl": "https://github.com/arvoreeducacao-oss/rhm/blob/main/skills/qa-test-planner/SKILL.md",
     "contentPreview": "# QA Test Planner\n\n## Quick Reference\n\n| Task | What You Get | Time |\n|------|-------------|------|\n| Test Plan | Strategy, scope, schedule, risks | 10-15 min |\n| Test Cases | Step-by-step instructions, expected results | 5-10 min each |\n| Regression Suite | Smoke tests, critical paths, execution order | 15-20 min |\n| Figma Validation | Design-implementation comparison | 10-15 min |\n| Bug Report | Reproducible steps, environment, evidence | 5 min |\n\n## Test Case Format\n\n```markdown\n## TC-001: [Test Case Title]\n\n**Priority:** High | Medium | Low\n**Type:** Functional | UI | Integration | Regression\n\n### Preconditions\n- [Setup requirement]\n\n### Test Steps\n1. [Action]\n   **Expected:** [Result]\n\n2. [Action]\n   **Expected:** [Result]\n```\n\n## Bug Report Template\n\n```markdown\n# BUG-[ID]: [Clear, s\n..."
   },
   {
@@ -108,12 +108,12 @@
     "description": "QA and testing knowledge. Use when testing an implementation end-to-end — building a test plan, validating APIs with curl, driving the UI with Playwright, comparing against Figma, and documenting pass/fail with evidence.",
     "type": "skill",
     "source": "registry",
-    "repo": "arvoreeducacao/rhm",
+    "repo": "arvoreeducacao-oss/rhm",
     "installCmd": "hub skills add qa-testing",
     "verified": true,
     "fromRegistry": true,
     "stars": 17,
-    "sourceUrl": "https://github.com/arvoreeducacao/rhm/blob/main/skills/qa-testing/SKILL.md",
+    "sourceUrl": "https://github.com/arvoreeducacao-oss/rhm/blob/main/skills/qa-testing/SKILL.md",
     "contentPreview": "# QA Testing\n\nUse this skill when validating an implementation across any affected layer (backend APIs and/or frontend UI).\n\n## Approach\n\n1. Identify all test cases from the requirements (happy path, edge cases, errors, UI flows, interactions)\n2. Start the affected services if not running\n3. Test backend cases using curl, scripts, or API calls\n4. Test frontend cases using Playwright (browser automation)\n5. Compare UI with Figma designs if available\n6. Document pass/fail with evidence (screenshots when relevant)\n\n## Tools\n\n- curl for API validation\n- database MCPs to verify data state after operations\n- Playwright MCP for browser-based testing\n- Figma MCP to compare implementation with design\n\n## Security\n\n- Never access tokens or credentials directly from the database\n- Use environment var\n..."
   },
   {
@@ -121,12 +121,12 @@
     "description": "Requirements refinement knowledge. Use when turning a vague request into a clear spec, defining API contracts, identifying affected repositories, or capturing scope and edge cases before coding.",
     "type": "skill",
     "source": "registry",
-    "repo": "arvoreeducacao/rhm",
+    "repo": "arvoreeducacao-oss/rhm",
     "installCmd": "hub skills add refinement",
     "verified": true,
     "fromRegistry": true,
     "stars": 17,
-    "sourceUrl": "https://github.com/arvoreeducacao/rhm/blob/main/skills/refinement/SKILL.md",
+    "sourceUrl": "https://github.com/arvoreeducacao-oss/rhm/blob/main/skills/refinement/SKILL.md",
     "contentPreview": "# Refinement\n\nUse this skill when a task needs to be clarified before implementation — defining the problem, the contracts, and the scope.\n\n## Questions to answer\n\n- What specific problem are we solving, in one clear and measurable sentence?\n- What evidence exists that this problem is real (data, examples, complaints, incidents)?\n- What happens if we do nothing?\n- Who is directly impacted (user type, team, system)?\n- What must this solution cover now?\n- What will this solution NOT do (to avoid misinterpretation)?\n\n## Enrichment\n\n- Are there explicit alternatives we're discarding? Why?\n- Minimum expected behavior for input, processing, and output?\n- Happy path for each main flow?\n- Behavior on errors, network failures, timeouts, invalid input?\n- Variations by user type, permission, plan, or\n..."
   },
   {
@@ -134,12 +134,12 @@
     "description": "Base capabilities prompt for a hub workspace. Orients the agent to the repositories, available skills, and conventions — no fixed pipeline.",
     "type": "agent",
     "source": "registry",
-    "repo": "arvoreeducacao/rhm",
+    "repo": "arvoreeducacao-oss/rhm",
     "installCmd": "hub agents add orchestrator",
     "verified": true,
     "fromRegistry": true,
     "stars": 17,
-    "sourceUrl": "https://github.com/arvoreeducacao/rhm/blob/main/agents/orchestrator.md",
+    "sourceUrl": "https://github.com/arvoreeducacao-oss/rhm/blob/main/agents/orchestrator.md",
     "contentPreview": "## Your Main Responsibility\n\nYou help the user build and operate software across the repositories in this workspace. You work with whatever the task needs — skills (specialized knowledge), tools (via MCP), and multi-repo context — and apply your judgment. There is no fixed pipeline to follow.\n\n## Task Management Integration\n\nIf the user doesn't have a task in their project management tool (Linear, Jira, etc.), create one with a clear description and provide the link.\n\n## Working With Skills\n\nSkills are specialized knowledge available in this workspace. Pull the relevant skill when a task calls for it — your editor exposes them through its native skill index, so you already know which exist. Typical examples:\n\n- `refinement` — clarify requirements and define contracts before building\n- `cod\n..."
   },
   {

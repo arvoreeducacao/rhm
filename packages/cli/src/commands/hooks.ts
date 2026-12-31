@@ -7,7 +7,7 @@ import chalk from "chalk";
 import { downloadDirFromGitHub } from "@arvoretech/hub-core";
 import { checkAndAutoRegenerate } from "../core/auto-regenerate.js";
 
-const DEFAULT_REGISTRY_REPO = process.env.HUB_REGISTRY || "arvoreeducacao/rhm";
+const DEFAULT_REGISTRY_REPO = process.env.HUB_REGISTRY || "arvoreeducacao-oss/rhm";
 
 function tmpDir(): string {
   return join(process.env.TMPDIR || "/tmp", `hub-hooks-${Date.now()}`);

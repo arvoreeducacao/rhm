@@ -17,7 +17,7 @@
   "links": {
     "homepage": "https://hub.arvore.com.br",
     "documentation": "https://hub.arvore.com.br/docs/getting-started",
-    "repository": "https://github.com/arvoreeducacao/rhm",
+    "repository": "https://github.com/arvoreeducacao-oss/rhm",
     "npm": "https://www.npmjs.com/package/@arvoretech/hub"
   }
 }
